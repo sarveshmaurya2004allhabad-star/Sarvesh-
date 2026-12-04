@@ -558,13 +558,13 @@ html[lang="hi"] .drawer a{font-family:"Teko",var(--disp)}
         <button type="button" class="vframe mini" id="hMini" aria-label="Next project"><img id="hMiniImg" alt="" src="assets/img/reliance-poster.jpg"><span class="chip dark">Up next</span><span class="mn" id="hMiniName" translate="no"></span></button>
         <span class="knot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span>
         <div class="vframe main" id="hMain" role="button" tabindex="0" aria-label="Turn sound on or off">
-          <video id="hv" playsinline muted preload="metadata" poster="assets/img/prateek.jpg"></video>
+          <video id="hv" playsinline muted preload="metadata" poster="assets/img/delray.jpg"></video>
           <span class="chip acc">Edited by me</span>
           <span class="chip dark snd" id="hSnd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="hSndW" d="M17 9l4 6M21 9l-4 6"/></svg><span id="hSndL">Tap for sound</span></span>
           <span class="hbar" aria-hidden="true"><i id="hBar"></i></span>
         </div>
       </div>
-      <p class="pcap"><span><b id="hName" translate="no">Prateek Group</b> · <span id="hFmt"></span></span><span class="tc" id="hTime" translate="no">0:00</span></p>
+      <p class="pcap"><span><b id="hName" translate="no">Delray Beach realtors</b> · <span id="hFmt"></span></span><span class="tc" id="hTime" translate="no">0:00</span></p>
     </div>
   </div>
 </section>
@@ -602,7 +602,7 @@ html[lang="hi"] .drawer a{font-family:"Teko",var(--disp)}
   <div class="rail" id="rail" tabindex="0" aria-label="Projects. Scroll sideways to see more."></div>
   <div class="rail-ctrl">
     <div class="rail-bar" aria-hidden="true"><i id="railThumb"></i></div>
-    <span class="rail-count" id="railCount" aria-hidden="true" translate="no">1 / 10</span>
+    <span class="rail-count" id="railCount" aria-hidden="true" translate="no">1 / 11</span>
     <button type="button" class="ib" id="railPrev" aria-label="Previous projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button type="button" class="ib" id="railNext" aria-label="Next projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
   </div>
@@ -935,6 +935,8 @@ html[lang="hi"] .drawer a{font-family:"Teko",var(--disp)}
   /* ===== Projects. Add a new one by copying a line.
      cat = ad / creator / motion (for the filter). fol = followers ('' to hide). hi = Hindi text. ===== */
   var P = [
+    { name:'Delray Beach realtors', cat:'ad',    fmt:'International ad', fol:'',   note:'Florida, USA',            did:'Two-host real estate reel with word-by-word captions, drone shots and fast, clean cuts.', vid:'delray.mp4', poster:'delray.jpg',
+      hi:{ name:'डेलरे बीच रियल्टर्स', fmt:'इंटरनेशनल ऐड', note:'फ़्लोरिडा, अमेरिका', did:'वर्ड-बाय-वर्ड कैप्शन, ड्रोन शॉट्स और तेज़, साफ़ कट्स के साथ दो होस्ट वाली रियल एस्टेट रील।' } },
     { name:'Prateek Group',       cat:'ad',      fmt:'Real estate ad', fol:'',     note:'',                        did:'Luxury real estate reel with news inserts, bold title cards, a logo reveal and cinematic captions.', vid:'prateek.mp4', poster:'prateek.jpg',
       hi:{ fmt:'रियल एस्टेट ऐड', did:'न्यूज़ क्लिप, बोल्ड टाइटल कार्ड, लोगो रिवील और सिनेमैटिक कैप्शन के साथ लग्ज़री रियल एस्टेट रील।' } },
     { name:'Atomberg',            cat:'ad',      fmt:'Brand ad',       fol:'',     note:'Posted on @info_by_ansh', did:'Product reel with hook, captions, B-roll graphics and sound design.', vid:'atomberg.mp4', poster:'atomberg.jpg',
@@ -957,7 +959,7 @@ html[lang="hi"] .drawer a{font-family:"Teko",var(--disp)}
       hi:{ name:'मोशन ग्राफ़िक्स', fmt:'मोशन', did:'एनिमेटेड टाइप के साथ इलस्ट्रेटेड मोशन पीस।' } }
   ];
   /* projects shown in the hero player tabs (by position in the list above) */
-  var FEAT = [0, 1, 2, 4];
+  var FEAT = [0, 1, 2, 3];
   var BRANDS = ['Prateek Group', 'Atomberg', 'Reliance Smart Bazaar', '@primenadeem', '@info_by_ansh', 'SchoolGram', 'Thrinic', '@alchemist_healer77', 'Prishita Singh'];
   var PLATS = ['Instagram Reels', 'YouTube Shorts', 'YouTube', 'Facebook', 'LinkedIn', 'Meta ads', 'WhatsApp Status'];
   var WA = 'https://wa.me/919214031187?text=';
